@@ -360,7 +360,7 @@ PieDonut=function(data,mapping,
                                         fill = pies),alpha=pieAlpha,color=color,
                              data = df)+transparent()+
                 scale_fill_manual(values=mainCol)+
-                xlim(r3*c(-1,1))+ylim(r3*c(-1,1))+guides(fill=FALSE)
+                xlim(r3*c(-1,1))+ylim(r3*c(-1,1))+guides(fill="none")
         if((labelposition==1)&(is.null(donuts))){
                 p1<-p1+ geom_segment(aes_string(x="segx",y="segy",
                                                 xend="segxend",yend="segyend"),data=df)+
@@ -399,7 +399,7 @@ PieDonut=function(data,mapping,
 
                 p3<-p3+transparent()+
                         scale_fill_manual(values=subColor)+
-                        xlim(r3*c(-1,1))+ylim(r3*c(-1,1))+guides(fill=FALSE)
+                        xlim(r3*c(-1,1))+ylim(r3*c(-1,1))+guides(fill="none")
 
                 p3
                 if(labelposition==1){
